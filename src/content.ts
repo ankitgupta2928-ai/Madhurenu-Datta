@@ -399,6 +399,14 @@ export const siteContent = {
           alt: 'Vertical Oreo Double Stuf reel showing a girl eating Double Stuf Oreos as Lick text pops up four times above the pack',
         },
         {
+          id: 'digital-reel-toothsi-smile',
+          title: 'Toothsi by MakeO — 0.13 Seconds',
+          videoSrc: '/assets/aistudio/2_b2203ed4.mp4',
+          posterImage: '/assets/aistudio/poster_reel_toothsi.webp',
+          duration: '01:33',
+          alt: 'Vertical Toothsi by MakeO reel highlighting that people judge a smile in 0.13 seconds and showcasing invisible aligners',
+        },
+        {
           id: 'digital-reel-nippon-delulu',
           title: 'Nippon India Mutual Fund — Less Delulu 2027',
           videoSrc: '/assets/aistudio/Nippon_New_Year_Video_Revised_d35695d8.mp4',
@@ -413,6 +421,14 @@ export const siteContent = {
           posterImage: '/assets/aistudio/poster_reel_nippon_wrap.webp',
           duration: '00:50',
           alt: 'Vertical #InvestBae reel for Nippon India Mutual Fund styled as a year-in-review wrap recapping 2026 money habits and 2027 financial planning',
+        },
+        {
+          id: 'digital-reel-nippon-xmas',
+          title: 'Nippon India Mutual Fund — Christmas Investors',
+          videoSrc: '/assets/aistudio/8_3823ea9d.mp4',
+          posterImage: '/assets/aistudio/poster_reel_nippon_xmas.webp',
+          duration: '00:55',
+          alt: 'Vertical #InvestBae reel for Nippon India Mutual Fund imagining four Christmas characters as investor personalities',
         },
       ] satisfies FilmProject[],
       projects: [

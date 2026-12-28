@@ -158,6 +158,7 @@ async function startServer(): Promise<void> {
   app.use(mediaRangeHandler);
 
   if (!isProduction) {
+    app.use(express.static(publicDir));
     const {createServer: createViteServer} = await import('vite');
     const vite = await createViteServer({
       server: {
