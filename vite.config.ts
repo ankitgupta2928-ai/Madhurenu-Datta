@@ -34,7 +34,7 @@ export default defineConfig(() => {
       include: ['react', 'react-dom', 'react-dom/client'],
     },
     build: {
-      copyPublicDir: false,
+      copyPublicDir: true,
       sourcemap: false,
     },
     resolve: {
