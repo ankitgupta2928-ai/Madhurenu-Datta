@@ -368,7 +368,7 @@ export const siteContent = {
       reels: [
         {
           id: 'digital-reel-01',
-          title: '1. Independence Power Up — Power Up Modes',
+          title: 'Independence Power Up — Power Up Modes',
           videoSrc: '/assets/aistudio/1__1__629abc36.mp4',
           posterImage: '/assets/aistudio/poster_reel_1.webp',
           duration: '00:07',
@@ -376,7 +376,7 @@ export const siteContent = {
         },
         {
           id: 'digital-reel-07',
-          title: '7. Independence Power Up — 404 System Upgrade',
+          title: 'Independence Power Up — 404 System Upgrade',
           videoSrc: '/assets/aistudio/7_f8ad840f.mp4',
           posterImage: '/assets/aistudio/poster_reel_7.webp',
           duration: '00:21',
@@ -384,7 +384,7 @@ export const siteContent = {
         },
         {
           id: 'digital-reel-08',
-          title: '8. Independence Power Up — Power Up Group',
+          title: 'Independence Power Up — Power Up Group',
           videoSrc: '/assets/aistudio/8_be6256cc.mp4',
           posterImage: '/assets/aistudio/poster_reel_8.webp',
           duration: '00:09',
@@ -407,14 +407,6 @@ export const siteContent = {
           alt: 'Vertical Toothsi by MakeO reel highlighting that people judge a smile in 0.13 seconds and showcasing invisible aligners',
         },
         {
-          id: 'digital-reel-nippon-delulu',
-          title: 'Nippon India Mutual Fund — Less Delulu 2027',
-          videoSrc: '/assets/aistudio/Nippon_New_Year_Video_Revised_d35695d8.mp4',
-          posterImage: '/assets/aistudio/poster_reel_nippon_delulu.webp',
-          duration: '01:04',
-          alt: 'Vertical #InvestBae reel for Nippon India Mutual Fund featuring an AI chatbot answering saving and wishlist questions to encourage 2027 financial planning',
-        },
-        {
           id: 'digital-reel-nippon-wrap',
           title: 'Nippon India Mutual Fund — Financial Wrapped',
           videoSrc: '/assets/aistudio/Nipoon_Short_copy_Spotify_Wrap_161226__1__6e84f48c.mp4',
@@ -429,6 +421,14 @@ export const siteContent = {
           posterImage: '/assets/aistudio/poster_reel_nippon_xmas.webp',
           duration: '00:55',
           alt: 'Vertical #InvestBae reel for Nippon India Mutual Fund imagining four Christmas characters as investor personalities',
+        },
+        {
+          id: 'digital-reel-nippon-delulu',
+          title: 'Nippon India Mutual Fund — Less Delulu 2027',
+          videoSrc: '/assets/aistudio/Nippon_New_Year_Video_Revised_d35695d8.mp4',
+          posterImage: '/assets/aistudio/poster_reel_nippon_delulu.webp',
+          duration: '01:04',
+          alt: 'Vertical #InvestBae reel for Nippon India Mutual Fund featuring an AI chatbot answering saving and wishlist questions to encourage 2027 financial planning',
         },
       ] satisfies FilmProject[],
       projects: [

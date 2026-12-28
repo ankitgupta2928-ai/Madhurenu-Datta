@@ -479,7 +479,7 @@ export default function App() {
                       className={
                         digitalReels.length === 1
                           ? 'flex justify-center'
-                          : 'mobile-swipe-track flex overflow-x-auto snap-x snap-mandatory no-scrollbar -mx-4 px-4 scroll-px-4 pb-2 gap-6 sm:mx-0 sm:px-0 sm:scroll-px-0 sm:pb-0 sm:overflow-visible sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-10 sm:justify-items-center'
+                          : 'mobile-swipe-track flex overflow-x-auto snap-x snap-mandatory no-scrollbar -mx-4 px-4 scroll-px-4 pb-2 gap-6 sm:mx-0 sm:px-0 sm:scroll-px-0 sm:pb-0 sm:overflow-visible sm:grid sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:gap-7 xl:gap-8 sm:justify-items-center'
                       }
                     >
                       {digitalReels.map((reel) => (
